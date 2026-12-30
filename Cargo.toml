@@ -4,6 +4,9 @@ version = "0.0.1"
 edition = "2024"
 authors = ["Junior Developer"]
 description = "Базовый крейт для создания GUI приложений на Windows"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/logicflow9-glitch/win_custom_gui"
+documentation = "https://docs.rs/win_custom_gui"
 
 [dependencies]
 windows = { version = "0.101.0", features = [
